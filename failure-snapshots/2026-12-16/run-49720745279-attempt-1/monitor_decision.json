@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "status": "alert",
+  "failure_type": "daily_email_failed",
+  "alert_required": true,
+  "snapshot_required": true,
+  "report_date": "2026-12-16",
+  "source_workflow_name": "Daily Report",
+  "source_run_id": 49720745279,
+  "source_run_attempt": 1,
+  "source_run_key": "49720745279-attempt-1",
+  "source_event": "schedule",
+  "source_conclusion": "failure",
+  "source_url": "https://github.com/GongLinHI/SHU-Notice-Push/actions/runs/49720745279",
+  "head_sha": "55f8c78a66ba2d62e472851ef692b2d306b8f24e",
+  "summary": "日报邮件投递失败，GitHub 未提供额外注解。",
+  "blockers": [
+    "daily_email_failed"
+  ],
+  "pipeline_exit_code": 0,
+  "publication_status": "published",
+  "counts": {
+    "new_count": 1,
+    "updated_count": 0,
+    "retried_count": 0,
+    "summarized_count": 1,
+    "failed_count": 0,
+    "manual_review_count": 0,
+    "source_error_count": 0,
+    "audit_error_count": 0,
+    "audit_warning_count": 0,
+    "refresh_seen_error_count": 0
+  },
+  "evidence_available": true
+}
