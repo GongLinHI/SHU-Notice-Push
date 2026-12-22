@@ -216,6 +216,7 @@ jobs:
           to: ${{ secrets.MAIL_TO }}
           from: ${{ secrets.MAIL_USERNAME }}
           html_body: file://resources/results/html/${{ steps.date.outputs.date }}.html
+          nodemailerdebug: true
 
       - name: Sanitize failure pipeline log
         if: always() && steps.publication.outputs.publication_status == 'blocked'
